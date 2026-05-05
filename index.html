@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Snake Dark Mode Mobile</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <h1>Snake Mobile</h1>
+          <p class="subtitle">Geser layar atau gunakan tombol untuk bergerak</p>
+        </div>
+        <div class="score-card" aria-live="polite">
+          <span>Skor</span>
+          <strong id="score">0</strong>
+        </div>
+      </header>
+
+      <section class="game-shell">
+        <canvas id="game" width="360" height="360" aria-label="Area game snake"></canvas>
+        <div id="overlay" class="overlay hidden" role="status">
+          <p id="overlay-text">Game Over</p>
+          <button id="restart-overlay" class="btn">Main Lagi</button>
+        </div>
+      </section>
+
+      <div class="actions">
+        <button id="restart" class="btn btn-secondary">Restart</button>
+      </div>
+
+      <section class="controls" aria-label="Kontrol sentuh">
+        <button class="ctrl" data-dir="up" aria-label="Atas">▲</button>
+        <div class="middle-row">
+          <button class="ctrl" data-dir="left" aria-label="Kiri">◀</button>
+          <button class="ctrl" data-dir="down" aria-label="Bawah">▼</button>
+          <button class="ctrl" data-dir="right" aria-label="Kanan">▶</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
